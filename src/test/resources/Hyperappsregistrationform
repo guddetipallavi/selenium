@@ -1,0 +1,9 @@
+browser=chrome
+url=https://www.instagram.com
+username=Amer
+password=testPassword123
+email=pallavi@123
+invalidusername=wrongpass123
+creditcardno=1234567890345678
+invalidcreditcard=1234567890
+expiredate=23/25
